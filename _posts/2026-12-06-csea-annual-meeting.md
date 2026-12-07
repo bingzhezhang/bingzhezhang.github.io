@@ -10,11 +10,11 @@ tags:
   - Technical Presentation
 ---
 
-On December 6, 2026, I delivered a technical presentation at the CSEA Annual Meeting on the practical applications of AI and Codex in civil and structural engineering.
+On December 6, 2026, I delivered a technical presentation at the CSEA Annual Seminar on the practical applications of automation and AI in structural engineering.
 
-The presentation focused on how AI-powered coding tools can assist engineers in automating engineering workflows, processing data, developing engineering tools, and improving work efficiency.
+The presentation focused on how automation and AI-powered tools can help engineers streamline engineering workflows, process data, develop engineering tools, and improve productivity.
 
-It was a great opportunity to exchange ideas and discuss the potential applications of AI in engineering practice with fellow engineering professionals.
+It was a great opportunity to exchange ideas with engineering professionals and discuss the potential of AI in engineering practice.
 
 Thank you to everyone who attended the presentation and contributed to the discussion.
 
